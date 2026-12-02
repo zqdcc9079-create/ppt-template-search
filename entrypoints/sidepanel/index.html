@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PPT 模板搜索</title>
+  </head>
+  <body>
+    <main class="app">
+      <header class="heading">
+        <img src="/icon-48.png" alt="" width="40" height="40" />
+        <h1>PPT 模板搜索</h1>
+      </header>
+
+      <form id="search-form" role="search">
+        <label class="visually-hidden" for="query">模板用途或主题</label>
+        <div class="search-box">
+          <span id="search-icon" class="search-icon" aria-hidden="true"></span>
+          <input id="query" placeholder="例如：极简毕业答辩、品牌提案" maxlength="100" autocomplete="off" required />
+          <button id="clear-query" type="button" class="icon-button" aria-label="清空搜索" hidden></button>
+          <button class="primary search-submit" type="submit">搜模板</button>
+        </div>
+        <nav class="suggested-searches" aria-label="试搜主题">
+          <button class="chip" type="button" data-query="毕业答辩">毕业答辩</button>
+          <button class="chip" type="button" data-query="商务汇报">商务汇报</button>
+          <button class="chip" type="button" data-query="品牌提案">品牌提案</button>
+          <button class="chip" type="button" data-query="作品集">作品集</button>
+        </nav>
+        <div class="search-options">
+          <label class="style-control" for="style"><span>风格</span><select id="style"></select></label>
+          <label class="check"><input id="free" type="checkbox" checked /> 优先免费</label>
+          <label class="check"><input id="format" type="checkbox" checked /> 优先 PPTX</label>
+        </div>
+      </form>
+
+      <section id="search-results" aria-label="搜索结果" hidden>
+        <div class="results-heading">
+          <h2 id="search-heading"></h2>
+          <button type="button" id="open-batch" class="secondary">打开 3 个搜索页</button>
+        </div>
+        <p id="navigation-status" class="status" role="status" hidden></p>
+        <div id="visual-links" class="visual-links" aria-label="看模板封面"></div>
+
+        <div class="live-heading">
+          <h2>实时模板候选</h2>
+          <span>优品PPT</span>
+        </div>
+        <p id="live-status" class="status" role="status"></p>
+        <ol id="live-matches" class="live-matches"></ol>
+        <p class="source-note">候选供学习参考。实际格式和获取方式见原站，商用需向作者确认。<a href="https://www.ypppt.com/about/copyright.html" target="_blank" rel="noopener noreferrer">版权声明</a></p>
+
+        <h2 class="more-searches">更多实时搜索</h2>
+        <div id="source-links" class="source-links" aria-label="其他实时搜索入口"></div>
+      </section>
+      <footer class="catalog-footer">搜索时将精简后的关键词发送至优品PPT。打开其他搜索入口会将搜索词发送给对应站点。</footer>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

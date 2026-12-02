@@ -1,0 +1,9 @@
+node_modules/
+.npm-cache/
+.wxt/
+.output/
+.qa/
+.env.local
+.env
+.env.*
+!.env.example

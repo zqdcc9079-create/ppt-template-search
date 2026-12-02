@@ -1,0 +1,24 @@
+{
+  "name": "ppt-resource-discovery",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "按用途和风格实时搜索中文 PPT 模板",
+  "scripts": {
+    "prepare": "wxt prepare",
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "build": "wxt build && wxt build -b edge",
+    "zip": "wxt zip && wxt zip -b edge",
+    "check": "wxt prepare && tsc --noEmit",
+    "test": "node --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "5.9.3",
+    "wxt": "0.21.5"
+  }
+}
